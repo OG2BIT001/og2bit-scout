@@ -22,3 +22,8 @@ python3 tests/test_app.py
 4. `GITHUB_GATEWAY_BASE_URL=<gateway_base_url> GITHUB_REPO=OG2BIT001/og2bit-scout PORT=8080 python3 app.py`
 5. Register web service: `sprite-env service register http 8080` (per Sprites 2 docs; verify name/port flags in dashboard).
 Without the gateway env the app runs in honest local-demo mode and says so.
+
+## Live
+- Demo: https://og2bit-scout-cal67.sprites.app
+- Code: https://github.com/OG2BIT001/og2bit-scout
+- Digest proof: https://github.com/OG2BIT001/og2bit-scout/issues/1 (filed via Sprites GitHub connector gateway, 2026-12-26)
